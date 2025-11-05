@@ -17,7 +17,7 @@ let caja = {
   0.01: 1
 };
 
-// 🧮 Calcular total de dinero
+// Calcular total de dinero
 function calcularTotal(dinero) {
   return Object.entries(dinero).reduce(
     (total, [valor, cantidad]) => total + parseFloat(valor) * cantidad,
@@ -25,7 +25,7 @@ function calcularTotal(dinero) {
   );
 }
 
-// 💰 Calcular cambio óptimo
+// Calcular cambio óptimo
 function devolverCambio(caja, cambio) {
   cambio = Math.round(cambio * 100) / 100;
   let cambioDevuelto = {};
@@ -50,7 +50,7 @@ function devolverCambio(caja, cambio) {
   }
 
   if (cambio !== 0) {
-    console.log("❌ No hay suficiente cambio en la caja.");
+    console.log(" No hay suficiente cambio en la caja.");
     return null;
   }
 
@@ -70,10 +70,10 @@ function registrarVenta(precio, pagoCliente, caja) {
   }
 
   if (totalPagado < precio) {
-    console.log("❌ Pago insuficiente.");
+    console.log("Pago insuficiente.");
     return;
   } else if (totalPagado === precio) {
-    console.log("✅ Pago justo, no se devuelve cambio.");
+    console.log("Pago justo, no se devuelve cambio.");
     return;
   } else {
     let cambio = Math.round((totalPagado - precio) * 100) / 100;
